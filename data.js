@@ -2,7 +2,7 @@
 const CONFIG = {
   nombre: "Leiva Cristales",
   lema: ["Diseño", "Seguridad", "Calidad"],
-  whatsapp: "5491100000000",   // PENDIENTE CLIENTE: número real (549 + área + número, sin + ni espacios)
+  whatsapp: "5491136124603",   // número real de la bio de Instagram (11 3612-4603)
   instagram: "vidrierialeivacristales",
   pin: "1234",                 // PIN del panel (demo). En producción el panel va con login real (Supabase).
   servicios: [
